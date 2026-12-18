@@ -13,6 +13,11 @@
     content="Open source contributions by Toka Nani (@NaniToka) across Dapr, WasmEdge, Bytecode Alliance Wasmtime, Google zerocopy, MoFA, and OpenVINO."
   >
   <title>Toka Nani — Open Source Contributions</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d1117'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='monospace' font-size='14' font-weight='700' fill='%23e6edf3'%3ETN%3C/text%3E%3C/svg%3E"
+  >
   <script src="theme-init.js"></script>
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
@@ -23,19 +28,55 @@
   <header class="site-header">
     <div class="container header-inner">
       <div class="identity">
-        <div class="identity-row">
-          <h1 id="profile-title">Open Source Contributions</h1>
-          <a
-            id="profile-handle-link"
-            class="handle-pill"
-            href="https://github.com/NaniToka"
-            target="_blank"
-            rel="noopener noreferrer"
-          >@NaniToka</a>
+        <div class="profile-top">
+          <img
+            class="profile-avatar"
+            src="assets/profile.jpg"
+            alt="Toka Nani"
+            width="76"
+            height="76"
+          >
+          <div class="profile-intro">
+            <div class="identity-row">
+              <h1 id="profile-title">Toka Nani</h1>
+              <a
+                id="profile-handle-link"
+                class="handle-pill"
+                href="https://github.com/NaniToka"
+                target="_blank"
+                rel="noopener noreferrer"
+              >@NaniToka</a>
+            </div>
+            <p class="profile-role">B.Tech CSE '28 · Open Source Contributor · Google Student Ambassador 2026</p>
+          </div>
         </div>
+
         <p id="profile-tagline" class="tagline">
-          Systems, distributed runtimes, WebAssembly runtimes, and AI agent infrastructure across CNCF, Bytecode Alliance, Google, and Intel.
+          Systems and backend engineer contributing to distributed runtimes, WebAssembly runtimes, and AI agent infrastructure across Go, Rust, C++, and Python (Dapr, WasmEdge, Wasmtime, Google zerocopy, MoFA, OpenVINO).
         </p>
+
+        <ul class="contact-links" aria-label="Contact and profile links">
+          <li>
+            <a class="contact-pill" href="mailto:tokananiy@gmail.com">tokananiy@gmail.com</a>
+          </li>
+          <li>
+            <a
+              class="contact-pill"
+              href="https://www.linkedin.com/in/toka-nani-33a124359"
+              target="_blank"
+              rel="noopener noreferrer"
+            >LinkedIn</a>
+          </li>
+          <li>
+            <a
+              class="contact-pill"
+              href="https://github.com/NaniToka"
+              target="_blank"
+              rel="noopener noreferrer"
+            >GitHub</a>
+          </li>
+          <li class="contact-location">Vijayawada, India</li>
+        </ul>
       </div>
 
       <div class="header-actions">
@@ -48,12 +89,6 @@
         >
           <span id="theme-toggle-label">Dark</span>
         </button>
-        <a
-          class="github-link"
-          href="https://github.com/NaniToka"
-          target="_blank"
-          rel="noopener noreferrer"
-        >GitHub Profile</a>
       </div>
     </div>
   </header>

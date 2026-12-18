@@ -115,7 +115,28 @@ input:focus-visible {
 }
 
 .identity {
-  flex: 1 1 540px;
+  flex: 1 1 560px;
+}
+
+.profile-top {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.profile-avatar {
+  width: 76px;
+  height: 76px;
+  border-radius: 12px;
+  object-fit: cover;
+  object-position: top center;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  flex: 0 0 auto;
+}
+
+.profile-intro {
+  min-width: 0;
 }
 
 .identity-row {
@@ -123,6 +144,12 @@ input:focus-visible {
   align-items: center;
   gap: 10px;
   flex-wrap: wrap;
+}
+
+.profile-role {
+  margin: 4px 0 0;
+  font-size: 13.5px;
+  color: var(--muted);
 }
 
 h1 {
@@ -148,10 +175,44 @@ h1 {
 }
 
 .tagline {
-  margin: 8px 0 0;
-  color: var(--muted);
+  margin: 12px 0 0;
+  color: var(--text);
   font-size: 14px;
-  max-width: 660px;
+  max-width: 680px;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+}
+
+.contact-pill {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--text);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  padding: 3px 10px;
+  border-radius: 6px;
+}
+
+.contact-pill:hover {
+  border-color: var(--link);
+  color: var(--link);
+  text-decoration: none;
+}
+
+.contact-location {
+  font-size: 12.5px;
+  color: var(--muted);
+  padding-left: 4px;
 }
 
 .header-actions {
