@@ -524,15 +524,89 @@ h1 {
 }
 
 @media (max-width: 720px) {
+  .container {
+    padding: 0 14px;
+  }
+
+  .site-header {
+    padding: 20px 0 18px;
+  }
+
+  .header-inner {
+    position: relative;
+  }
+
+  .header-actions {
+    position: absolute;
+    top: 0;
+    right: 14px;
+  }
+
+  .profile-top {
+    padding-right: 68px;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .profile-avatar {
+    width: 60px;
+    height: 60px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  .contact-pill {
+    min-height: 36px;
+    padding: 6px 10px;
+  }
+
   .summary-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 18px 0 16px;
+  }
+
+  .tab-btn {
+    min-height: 38px;
+    padding: 7px 12px;
   }
 
   .filter-inputs {
     grid-template-columns: 1fr;
   }
 
+  .select-input,
+  .search-input {
+    height: 42px;
+    font-size: 16px;
+  }
+
+  .pr-item {
+    padding: 12px 14px;
+  }
+
   .pr-top {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .pr-link {
+    overflow-wrap: anywhere;
+  }
+
+  .status-badge {
+    align-self: flex-start;
+    margin-left: 24px;
+  }
+
+  .pr-summary,
+  .pr-meta {
+    margin-left: 0;
+  }
+
+  .footer-inner {
     flex-direction: column;
     gap: 6px;
   }
